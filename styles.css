@@ -1,0 +1,529 @@
+body {
+  margin: 0;
+  background-color: #f5f3ec;
+  color: #24362f;
+  font-family: Arial, sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 8%;
+  background-color: #f8f7f1;
+  border-bottom: 1px solid #ddddcf;
+}
+
+.logo {
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+nav a {
+  display: inline-block;
+  margin: 5px;
+  padding: 10px;
+  border-radius: 20px;
+  color: #314b3e;
+  font-size: 13px;
+}
+
+nav a:hover,
+nav a.active {
+  background-color: #314b3e;
+  color: white;
+}
+
+.header-cta,
+.button {
+  display: inline-block;
+  padding: 12px 18px;
+  background-color: #314b3e;
+  color: white;
+  font-size: 13px;
+}
+
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 650px;
+  overflow: hidden;
+  background-color: #314b3e;
+  color: white;
+}
+
+.hero-image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(60%);
+}
+
+.hero::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(20, 35, 29, 0.65), transparent);
+  content: "";
+}
+
+.hero-text {
+  position: relative;
+  z-index: 1;
+  width: 500px;
+  margin-left: 14%;
+}
+
+h1 {
+  margin: 10px 0;
+  font-family: Georgia, serif;
+  font-size: 46px;
+  font-weight: normal;
+}
+
+h2 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  font-weight: normal;
+}
+
+.green-text {
+  color: #7eaa5d;
+}
+
+.hero .green-text {
+  color: #b4d889;
+}
+
+.hero h1 {
+  font-size: 58px;
+}
+
+.hero-kicker {
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.hero-text p {
+  max-width: 380px;
+  line-height: 1.7;
+}
+
+.button-light {
+  width: fit-content;
+  background-color: #f5f3ec;
+  color: #24362f;
+}
+
+.hero-caption {
+  position: absolute;
+  right: 7%;
+  bottom: 18px;
+  left: 7%;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  margin: 0;
+  color: white;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.intro,
+.next-hike,
+.club-content {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  padding: 70px 12%;
+}
+
+.section-kicker {
+  color: #65836a;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.intro > .section-kicker {
+  min-width: 170px;
+}
+
+.intro-main p,
+.next-hike p,
+.page-heading p,
+.mountain-row p,
+.club-content p,
+.join-section p {
+  color: #65736b;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.text-link {
+  display: inline-block;
+  margin-top: 10px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #65836a;
+  font-size: 14px;
+}
+
+.mountains-preview {
+  padding: 65px 8%;
+  background-color: #e9e9df;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 3% 30px;
+}
+
+.section-heading h2 {
+  margin-top: 5px;
+}
+
+.mountain-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.mountain-card {
+  width: 30%;
+  min-width: 220px;
+  flex-grow: 1;
+  background-color: #f5f3ec;
+}
+
+.mountain-card img {
+  display: block;
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.mountain-copy {
+  padding: 15px 18px;
+}
+
+.mountain-copy h3 {
+  margin: 0 0 8px;
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-weight: normal;
+}
+
+.mountain-copy p {
+  color: #65736b;
+  font-size: 14px;
+}
+
+.next-hike {
+  justify-content: space-between;
+}
+
+.event-detail {
+  padding-left: 15px;
+  border-left: 3px solid #7eaa5d;
+}
+
+.button-dark {
+  background-color: #314b3e;
+  color: white;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 25px 8%;
+  background-color: #314b3e;
+  color: white;
+  font-size: 13px;
+}
+
+.footer-brand {
+  font-weight: bold;
+}
+
+.page-heading {
+  padding: 55px 12%;
+  background-color: #e9e9df;
+}
+
+.page-heading h1 {
+  font-size: 42px;
+}
+
+.page-heading p:last-child {
+  max-width: 650px;
+}
+
+.mountain-list {
+  padding: 30px 12%;
+}
+
+.mountain-row {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 35px 0;
+  border-bottom: 1px solid #d7d8cf;
+}
+
+.mountain-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.mountain-row img {
+  width: 48%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.mountain-row div {
+  flex: 1;
+}
+
+.mountain-row h2,
+.club-content h2,
+.join-section h2 {
+  margin: 10px 0;
+  font-size: 34px;
+}
+
+.mountain-facts {
+  color: #526858 !important;
+  font-size: 13px !important;
+}
+
+.callout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 40px 12%;
+  background-color: #e9e9df;
+}
+
+.callout h2 {
+  font-size: 30px;
+}
+
+.calendar-wrap {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 45px 8%;
+}
+
+.calendar-note {
+  color: #526858;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.event {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 22px 0;
+  border-bottom: 1px solid #d7d8cf;
+}
+
+.event-date {
+  min-width: 70px;
+  padding: 10px;
+  border: 1px solid #bfc8b9;
+  text-align: center;
+}
+
+.event-date strong {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 30px;
+  font-weight: normal;
+}
+
+.event-date span,
+.event-side {
+  color: #65736b;
+  font-size: 12px;
+}
+
+.event-info {
+  flex: 1;
+}
+
+.event-info h2 {
+  margin: 5px 0;
+  font-size: 23px;
+}
+
+.event-info p {
+  color: #65736b;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.event-side {
+  text-align: right;
+}
+
+.calendar-subheading {
+  margin-top: 45px;
+  font-family: Georgia, serif;
+  font-size: 28px;
+  font-weight: normal;
+}
+
+.calendar-intro,
+.calendar-disclaimer {
+  color: #65736b;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.club-photo {
+  width: 50%;
+  height: 380px;
+  object-fit: cover;
+}
+
+.club-text {
+  flex: 1;
+}
+
+.join-section {
+  padding: 55px 12%;
+  background-color: #e9e9df;
+}
+
+.contact-line a {
+  text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+  .site-header,
+  .intro,
+  .next-hike,
+  .club-content,
+  .mountain-row,
+  .mountain-row.reverse,
+  .event,
+  footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .site-header {
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 2px;
+    padding: 8px;
+  }
+
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero-image,
+  .hero-text,
+  .mountain-row img,
+  .club-photo {
+    width: 100%;
+  }
+
+  .hero-image {
+    height: 300px;
+  }
+
+  .hero-text {
+    padding: 30px 8%;
+  }
+
+  h1 {
+    font-size: 38px;
+  }
+
+  h2 {
+    font-size: 30px;
+  }
+
+  .intro,
+  .next-hike,
+  .club-content,
+  .page-heading,
+  .join-section {
+    padding: 40px 8%;
+  }
+
+  .section-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .mountain-card {
+    width: 100%;
+  }
+
+  .mountain-row img,
+  .club-photo {
+    height: 250px;
+  }
+
+  .event-side {
+    text-align: left;
+  }
+
+  footer {
+    align-items: flex-start;
+  }
+
+  .hero {
+    display: block;
+    height: 600px;
+  }
+
+  .hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .hero-text {
+    width: auto;
+    height: 100%;
+    margin: 0 8%;
+    padding: 110px 0 0;
+  }
+
+  .hero h1 {
+    font-size: 46px;
+  }
+
+  .hero-caption {
+    display: block;
+    font-size: 10px;
+    line-height: 1.8;
+  }
+}
